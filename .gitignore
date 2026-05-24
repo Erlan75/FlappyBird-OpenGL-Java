@@ -1,0 +1,11 @@
+# Archivos compilados de Java
+*.class
+
+# Carpetas de Maven
+target/
+
+# Configuraciones del IDE
+.vscode/
+.settings/
+.classpath
+.project

@@ -1,0 +1,452 @@
+2026-05-19T13:18:53.262Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:18:53.262Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "precheckCompleted",
+  "status": "succeeded",
+  "phase": "precheck",
+  "details": {
+    "baseJdkVersion": "17",
+    "targetVersion": "25"
+  },
+  "message": "Precheck: detected Java 17 in pom.xml; target: latest LTS Java 25."
+}}).
+2026-05-19T13:18:53.263Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:18:53.265Z [INFO] Project c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class is a maven project, try to get java version from pom.xml
+2026-05-19T13:18:53.283Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'precheckCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:18:53.284Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:18:53.286Z [INFO] Project java version: 17
+2026-05-19T13:18:53.287Z [INFO] Maven project detected.
+2026-05-19T13:18:53.287Z [INFO] Build tool type: mvn
+2026-05-19T13:18:53.361Z [INFO] JDK: undefined
+2026-05-19T13:18:53.361Z [ERROR] Failed to detect or resolve JDK for the project at c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class.
+2026-05-19T13:18:53.362Z [WARN] [ReportEventTool] Full project info unavailable, attempting lightweight fallback: UserError: Failed to detect or resolve JDK for the project at c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class. Please ensure JDK 17 is installed and properly configured on the machine.
+2026-05-19T13:18:53.363Z [INFO] Maven project detected.
+2026-05-19T13:18:53.364Z [INFO] Project c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class is a maven project, try to get java version from pom.xml
+2026-05-19T13:19:05.198Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:19:05.198Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "planGenerationStarted",
+  "status": "succeeded",
+  "phase": "plan"
+}}).
+2026-05-19T13:19:05.199Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:19:05.199Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:19:05.199Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:19:05.246Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:19:05.246Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "planGenerationStarted",
+  "status": "succeeded",
+  "phase": "plan"
+}}).
+2026-05-19T13:19:05.247Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:19:05.248Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planGenerationStarted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:19:05.248Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:19:14.534Z [INFO] ---------------------prepare appmod-list-jdks----------------------
+2026-05-19T13:19:14.535Z [INFO] [Tool.prepareInvocation]({name: appmod-list-jdks, input: {
+  "sessionId": "20260519131853"
+}}).
+2026-05-19T13:19:14.535Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:19:14.536Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List jdks"
+}}).
+2026-05-19T13:19:14.536Z [INFO] ----------------------prepared appmod-list-jdks----------------------
+2026-05-19T13:19:14.575Z [INFO] ----------------------invoke appmod-list-jdks----------------------
+2026-05-19T13:19:14.576Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: auto, input: {
+  "sessionId": "20260519131853"
+}}).
+2026-05-19T13:19:14.576Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:19:14.589Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following jdks in your system:\n\n1. Java 25.0.2\n   📁 Path: C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\n   🏷️ Source: PATH\n\nTotal: 1 JDK installation(s) found"
+}}).
+2026-05-19T13:19:14.590Z [INFO] ----------------------invoked appmod-list-jdks----------------------
+2026-05-19T13:19:16.359Z [INFO] ---------------------prepare appmod-list-mavens----------------------
+2026-05-19T13:19:16.360Z [INFO] [Tool.prepareInvocation]({name: appmod-list-mavens, input: {
+  "sessionId": "20260519131853",
+  "includeVersion": true
+}}).
+2026-05-19T13:19:16.360Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:19:16.361Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List mavens"
+}}).
+2026-05-19T13:19:16.361Z [INFO] ----------------------prepared appmod-list-mavens----------------------
+2026-05-19T13:19:16.407Z [INFO] ----------------------invoke appmod-list-mavens----------------------
+2026-05-19T13:19:16.407Z [INFO] [Tool.invoke]({name: appmod-list-mavens, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "includeVersion": true
+}}).
+2026-05-19T13:19:16.408Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:19:18.031Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following maven installations in your system:\n\n1. Maven 3.9.14\n   📁 Path: C:\\Program Files\\Maven\\bin\n   🏷️ Source: MAVEN_HOME,PATH\n\nTotal: 1 Maven installation(s) found"
+}}).
+2026-05-19T13:19:18.032Z [INFO] ----------------------invoked appmod-list-mavens----------------------
+2026-05-19T13:25:38.755Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:25:38.773Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "environmentSetup",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "jdkPath": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+    "buildToolPath": "C:\\Program Files\\Maven\\bin"
+  },
+  "message": "JDK 25 and Maven available; Maven 3.9.14 used (consider upgrade to 4.x if required)."
+}}).
+2026-05-19T13:25:38.773Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:25:38.774Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:25:38.774Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:25:38.846Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:25:38.847Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "environmentSetup",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "jdkPath": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+    "buildToolPath": "C:\\Program Files\\Maven\\bin"
+  },
+  "message": "JDK 25 and Maven available; Maven 3.9.14 used (consider upgrade to 4.x if required)."
+}}).
+2026-05-19T13:25:38.847Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:25:38.848Z [INFO] Project c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class is a maven project, try to get java version from pom.xml
+2026-05-19T13:25:38.850Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'environmentSetup' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:25:38.850Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:25:38.852Z [INFO] Project java version: 25
+2026-05-19T13:25:38.869Z [INFO] Build tool type detected from path: mvn
+2026-05-19T13:25:38.870Z [INFO] Build tool type: mvn
+2026-05-19T13:25:38.870Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+  "version": "25"
+}
+2026-05-19T13:25:38.871Z [INFO] Build tool: {
+  "name": "mvn",
+  "path": "C:\\Program Files\\Maven\\bin",
+  "version": ""
+}
+2026-05-19T13:25:38.871Z [INFO] Project config: {
+  "buildTool": {
+    "path": "C:\\Program Files\\Maven\\bin",
+    "name": "mvn",
+    "version": ""
+  },
+  "jdk": {
+    "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+    "name": "java",
+    "version": "25"
+  },
+  "name": "opengl-java-class",
+  "dir": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class"
+}
+2026-05-19T13:25:48.971Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:25:48.971Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "baselineSetup",
+  "status": "skipped",
+  "phase": "execute",
+  "message": "Base JDK 17 not available on system; baseline compilation/tests skipped."
+}}).
+2026-05-19T13:25:48.972Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:25:48.973Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:25:48.974Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:25:49.062Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:25:49.062Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "baselineSetup",
+  "status": "skipped",
+  "phase": "execute",
+  "message": "Base JDK 17 not available on system; baseline compilation/tests skipped."
+}}).
+2026-05-19T13:25:49.063Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:25:49.065Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'baselineSetup' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:25:49.066Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:26:02.517Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:26:02.518Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeStepStarted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Update pom.xml to Java 25 and plugin versions"
+  }
+}}).
+2026-05-19T13:26:02.518Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:26:02.519Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:26:02.519Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:26:02.628Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:26:02.629Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeStepStarted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Update pom.xml to Java 25 and plugin versions"
+  }
+}}).
+2026-05-19T13:26:02.629Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:26:02.630Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeStepStarted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:26:02.630Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:26:24.155Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:26:24.156Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeStepCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Update pom.xml to Java 25 and plugin versions",
+    "commitId": "N/A"
+  }
+}}).
+2026-05-19T13:26:24.156Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:26:24.157Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:26:24.157Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:26:24.317Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:26:24.317Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeStepCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Update pom.xml to Java 25 and plugin versions",
+    "commitId": "N/A"
+  }
+}}).
+2026-05-19T13:26:24.318Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:26:24.321Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeStepCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:26:24.322Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:26:29.852Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:26:29.852Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "buildCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "message": "mvn -DskipTests clean test-compile succeeded"
+}}).
+2026-05-19T13:26:29.853Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:26:29.854Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:26:29.854Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:26:29.914Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:26:29.914Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "buildCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "message": "mvn -DskipTests clean test-compile succeeded"
+}}).
+2026-05-19T13:26:29.915Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:26:29.916Z [INFO] Project c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class is a maven project, try to get java version from pom.xml
+2026-05-19T13:26:29.917Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'buildCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:26:29.917Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:26:29.919Z [INFO] Project java version: 25
+2026-05-19T13:26:29.920Z [INFO] Maven project detected.
+2026-05-19T13:26:29.920Z [INFO] Build tool type: mvn
+2026-05-19T13:26:29.944Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+  "version": "25"
+}
+2026-05-19T13:26:29.950Z [INFO] Build tool: {
+  "name": "mvn",
+  "path": "C:\\Program Files\\Maven\\bin",
+  "version": "",
+  "source": "MAVEN_HOME,PATH"
+}
+2026-05-19T13:26:29.951Z [INFO] Project config: {
+  "buildTool": {
+    "path": "C:\\Program Files\\Maven\\bin",
+    "name": "mvn",
+    "version": "",
+    "source": "MAVEN_HOME,PATH"
+  },
+  "jdk": {
+    "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin",
+    "name": "java",
+    "version": "25"
+  },
+  "name": "opengl-java-class",
+  "dir": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class"
+}
+2026-05-19T13:26:29.952Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class
+2026-05-19T13:26:29.952Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class
+2026-05-19T13:26:29.953Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-085aa105-55aa-47ca-8ad3-e732764aa8c1.log
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.graphics:opengl-java-class >-------------------
+[INFO] Building opengl-java-class 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- help:3.5.1:effective-pom (default-cli) @ opengl-java-class ---
+[INFO] Effective-POM written to: c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class\effective-pom-085aa105-55aa-47ca-8ad3-e732764aa8c1.log
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.815 s
+[INFO] Finished at: 2026-05-19T09:26:32-04:00
+[INFO] ------------------------------------------------------------------------
+2026-05-19T13:26:33.004Z [INFO] [BaseBuildTool] Found 1 modules: .
+2026-05-19T13:26:33.016Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2026-05-19T13:26:33.016Z [INFO] [MavenBuildTool] Cleaning c:\Users\ERLAN\Documents\practicos\ProgramacionGrafica\opengl-java-class\opengl-java-class using Maven
+2026-05-19T13:26:33.017Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
+2026-05-19T13:26:53.806Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:26:53.806Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "testCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "message": "mvn clean test succeeded; all tests passed"
+}}).
+2026-05-19T13:26:53.807Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:26:53.807Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:26:53.807Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:26:53.878Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:26:53.879Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "testCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "message": "mvn clean test succeeded; all tests passed"
+}}).
+2026-05-19T13:26:53.880Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:26:53.881Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'testCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:26:53.882Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:27:41.383Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:27:41.384Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeValidationCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 5,
+    "stepTitle": "Final Validation - Run tests",
+    "commitId": "N/A"
+  },
+  "message": "All tests passed on Java 25; upgrade validated."
+}}).
+2026-05-19T13:27:41.384Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:27:41.385Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:27:41.385Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:27:41.467Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:27:41.468Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "upgradeValidationCompleted",
+  "status": "succeeded",
+  "phase": "execute",
+  "details": {
+    "stepNumber": 5,
+    "stepTitle": "Final Validation - Run tests",
+    "commitId": "N/A"
+  },
+  "message": "All tests passed on Java 25; upgrade validated."
+}}).
+2026-05-19T13:27:41.469Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:27:41.471Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeValidationCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:27:41.471Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:27:50.637Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:27:50.638Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "planExecutionCompleted",
+  "status": "succeeded",
+  "phase": "execute"
+}}).
+2026-05-19T13:27:50.638Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:27:50.639Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:27:50.639Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:27:50.735Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:27:50.736Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "planExecutionCompleted",
+  "status": "succeeded",
+  "phase": "execute"
+}}).
+2026-05-19T13:27:50.736Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:27:50.756Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planExecutionCompleted' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:27:50.757Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-05-19T13:27:52.783Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-05-19T13:27:52.784Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "summaryGenerated",
+  "status": "succeeded",
+  "phase": "summarize",
+  "message": "Upgrade completed: Java 25 validated; summary created."
+}}).
+2026-05-19T13:27:52.784Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-05-19T13:27:52.785Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-05-19T13:27:52.785Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-05-19T13:27:52.855Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-05-19T13:27:52.855Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260519131853",
+  "projectPath": "c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class",
+  "event": "summaryGenerated",
+  "status": "succeeded",
+  "phase": "summarize",
+  "message": "Upgrade completed: Java 25 validated; summary created."
+}}).
+2026-05-19T13:27:52.856Z [INFO] [Tool.invoke] do invoke.
+2026-05-19T13:27:52.858Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'summaryGenerated' reported!\nSession ID: 20260519131853,\nSession Dir: c:\\Users\\ERLAN\\Documents\\practicos\\ProgramacionGrafica\\opengl-java-class\\opengl-java-class\\.github\\java-upgrade\\20260519131853"
+}}).
+2026-05-19T13:27:52.858Z [INFO] ----------------------invoked appmod-report-event----------------------
